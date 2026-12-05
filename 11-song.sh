@@ -1,44 +1,33 @@
-#!/bin/sh
 
+#!/bin/sh
 
 while [ true ]; do
 
-   # you can show a prompt with the read command
-   read -p "Do rae mi fa so la ti do? (q to end) > " note
+    read -p "What's your favorite fast food? (q to quit) > " food
 
-case $note in
-   # each case matches a pattern
-   do|Do)
-      echo "Doe a deer a female deer"
-      ;;   
-   rae|Rae)
-      echo "Ray a drop of golden sun"
-      ;;
-   mi|Mi)
-      echo "Me a name a call myself"
-      ;;
-   fa|Fa)
-      echo "Far a long long way to run"
-      ;;
-   so|So)
-      echo "So a note that follows fa"
-      ;;
-   la|La)
-      echo "La a note that follow so"
-      ;;
-   ti|ta)
-      echo "Tea I drink with jam and bread"
-      ;;
-   q)
-      echo "Hope you enjoyed the sound of music"
-      exit 0
-      ;;
-   *) 
-      echo "Not a note"
-      ;;
-esac
+    case $food in
+        burger|Burger)
+            echo "A classic cheeseburger!"
+            ;;
+        pizza|Pizza)
+            echo "Pizza is always a good choice!"
+            ;;
+        tacos|Tacos)
+            echo "Taco Tuesday!"
+            ;;
+        fries|Fries)
+            echo "You can't go wrong with fries!"
+            ;;
+        chicken|Chicken)
+            echo "Some crispy chicken sounds good!"
+            ;;
+        q)
+            echo "Thanks for playing!"
+            exit 0
+            ;;
+        *)
+            echo "I don't recognize that food!"
+            ;;
+    esac
 
 done
-
-# exercise: Change the input question and case 
-# statement to another theme. 
