@@ -1,44 +1,17 @@
+
 #!/bin/sh
 
-
 while [ true ]; do
-
-   # you can show a prompt with the read command
-   read -p "Do rae mi fa so la ti do? (q to end) > " note
-
-case $note in
-   # each case matches a pattern
-   do|Do)
-      echo "Doe a deer a female deer"
-      ;;   
-   rae|Rae)
-      echo "Ray a drop of golden sun"
-      ;;
-   mi|Mi)
-      echo "Me a name a call myself"
-      ;;
-   fa|Fa)
-      echo "Far a long long way to run"
-      ;;
-   so|So)
-      echo "So a note that follows fa"
-      ;;
-   la|La)
-      echo "La a note that follow so"
-      ;;
-   ti|ta)
-      echo "Tea I drink with jam and bread"
-      ;;
-   q)
-      echo "Hope you enjoyed the sound of music"
-      exit 0
-      ;;
-   *) 
-      echo "Not a note"
-      ;;
-esac
-
+  read -p "What movie genre do you like? (q to quit) > " movie
+  case $movie in
+    comedy|Comedy) echo "Get ready for a good laugh!";;
+    horror|Horror) echo "Don't watch this one alone!";;
+    action|Action) echo "Time for some explosions!";;
+    romance|Romance) echo "A love story is coming up!";;
+    drama|Drama) echo "Prepare for an emotional ride!";;
+    q|Q) echo "Thanks for watching!"; exit 0;;
+    *) echo "Sorry, I don't recognize that genre.";;
+  esac
 done
 
-# exercise: Change the input question and case 
-# statement to another theme. 
+# Exercise: Change the input question and case statement to another theme.
